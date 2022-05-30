@@ -5,7 +5,8 @@
 # Descripción
 
  Tresure Hunt se trata de un juego en el que hay que encontrar un tesoro, este estará escondido en una imagen y el jugador tendrá que encontrarlo a base 
- de ["clicks"](https://github.com/Sr-fer/TresureHunt/wiki/Clicks) en la misma, al usuario se le proporcionará una serie de pistas según cuan lejos este del tesoro.
+ de ["clicks"](https://github.com/Sr-fer/TresureHunt/wiki/Clicks) en la misma, al usuario se le proporcionará una serie de pistas según cuan lejos este 
+ del tesoro.
 
  A su misma vez el jugador contará con un [cronómetro](), el cual contará el tiempo que el jugador tarda en encontrar el tesoro. 
 
