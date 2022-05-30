@@ -1,5 +1,7 @@
 # Desarrollo
 
+Aquí se definirán las partes principales del proyecto.
+
 ![image](https://user-images.githubusercontent.com/92371342/170965159-ece2101d-6f66-4aaf-b9d6-85ebaf0d3784.png)
 
 # Clases:
