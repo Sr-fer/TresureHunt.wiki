@@ -4,11 +4,11 @@
  de ["clicks"](https://github.com/Sr-fer/TresureHunt/wiki/Clicks) en la misma, al usuario se le proporcionará una serie de pistas según cuan lejos este 
  del tesoro.
 
- A su misma vez el jugador contará con un [cronómetro](), el cual contará el tiempo que el jugador tarda en encontrar el tesoro. 
+ A su misma vez el jugador contará con un [cronómetro](https://github.com/Sr-fer/TresureHunt/wiki/Temporizador), el cual contará el tiempo que el jugador tarda en encontrar el tesoro. 
 
  No todo es tan fácil, el cronómetro servirá tanto para medir el tiempo como un límite del mismo, podrás encontrar el tesoro antes de que se acabe el 
  tiempo?
 
- Si lo logras tu puntuación será guardada, podrás ser el que mejor puntuación tenga entre todos los codiciosos que busquen el tesoro? demuestra de lo que 
- vales.
+ [Si lo logras]() tu puntuación será guardada, podrás ser el que mejor puntuación tenga entre todos los codiciosos que busquen el tesoro? demuestra de lo 
+ que vales.
 
