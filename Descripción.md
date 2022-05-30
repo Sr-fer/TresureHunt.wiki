@@ -1,4 +1,4 @@
-# Descripción
+# Descripción aplicación
 
  ![image](https://user-images.githubusercontent.com/92371342/170958044-fe36fa1d-ed89-4eb2-b6db-65efcb9014d5.png)
 
