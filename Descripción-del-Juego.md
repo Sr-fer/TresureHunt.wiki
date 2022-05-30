@@ -9,9 +9,10 @@
 
  A su misma vez el jugador contará con un [cronómetro](https://github.com/Sr-fer/TresureHunt/wiki/Temporizador), el cual contará el tiempo que el jugador tarda en encontrar el tesoro. 
 
- No todo es tan fácil, el cronómetro servirá tanto para medir el tiempo como un límite del mismo, podrás encontrar el tesoro antes de que se acabe el 
- tiempo?
+ No todo es tan fácil, el cronómetro servirá tanto para medir el tiempo como un límite del mismo, podrás encontrar el tesoro antes de que se [acabe el 
+ tiempo?](https://github.com/Sr-fer/TresureHunt/wiki/Final-del-juego)
 
- [Si lo logras]() tu puntuación será guardada, podrás ser el que mejor puntuación tenga entre todos los codiciosos que busquen el tesoro? demuestra de lo 
+ [Si lo logras](https://github.com/Sr-fer/TresureHunt/wiki/Final-del-juego) tu puntuación será guardada, podrás ser el que mejor puntuación tenga entre 
+ todos los codiciosos que busquen el tesoro? demuestra de lo 
  que vales.
 
