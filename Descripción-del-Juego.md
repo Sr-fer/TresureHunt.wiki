@@ -8,7 +8,9 @@
  una serie de pistas según cuan lejos este 
  del tesoro.
 
- A su misma vez el jugador contará con un [cronómetro](https://github.com/Sr-fer/TresureHunt/wiki/Temporizador), el cual contará el tiempo que el jugador tarda en encontrar el tesoro. 
+ A su misma vez el jugador contará con un [cronómetro](https://github.com/Sr-fer/TresureHunt/wiki/Descripci%C3%B3n-de-la-mec%C3%A1nica-del-temporizador), 
+ el cual contará el tiempo que el jugador 
+ tarda en encontrar el tesoro. 
 
  No todo es tan fácil, el cronómetro servirá tanto para medir el tiempo como un límite del mismo, podrás encontrar el tesoro antes de que se [acabe el 
  tiempo?](https://github.com/Sr-fer/TresureHunt/wiki/Final-del-juego)
